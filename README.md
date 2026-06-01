@@ -1,16 +1,38 @@
-## Hi there 👋
+# Mohammed Haji Mudabbir
 
-<!--
-**Mohammed-Haji-Mudabbir/Mohammed-Haji-Mudabbir** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Data Scientist | ML Engineer | Data Analyst
 
-Here are some ideas to get you started:
+Passionate about building data-driven solutions at the intersection of Machine Learning, Quantitative Finance, Trading, and Analytics.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Areas of Interest
+
+* Machine Learning
+* Data Science
+* Quantitative Finance
+* Algorithmic Trading
+* Financial Analytics
+* Predictive Modeling
+* Data Visualization
+
+## Currently Working On
+
+* Trading & Financial Analysis Projects
+* Machine Learning Applications
+* Data Analytics Solutions
+* Quantitative Research
+
+## Tech Stack
+
+* Python
+* SQL
+* Pandas
+* NumPy
+* Scikit-Learn
+* TensorFlow
+* Power BI
+* Git
+* GitHub
+
+## Goal
+
+Building impactful data products and intelligent systems powered by analytics, machine learning, and financial insights.
